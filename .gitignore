@@ -1,0 +1,16 @@
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+dist/
+build/
+.next/
+*.pkl
+*.h5
+*.pt
+*.pth
+*.db
+*.sqlite
+*.zip
+.env
